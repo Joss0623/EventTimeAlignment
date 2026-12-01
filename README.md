@@ -2,7 +2,7 @@
 
 **Understanding Time, Aligning Attention: Temporal Reasoning for Web Forecasting**
 
-The ACM Web Conference (WWW) 2027 · Under review
+The ACM Web Conference (WWW) 2027 · Submitted, under review
 
 [Project page](https://joss0623.github.io/projects/event-time/) · [Research homepage](https://joss0623.github.io/)
 
